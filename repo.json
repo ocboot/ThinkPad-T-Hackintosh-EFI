@@ -1,0 +1,77 @@
+{
+  "repo": "ThinkPad-T-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad T",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad T (8 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T14 Gen 1",
+      "slug": "thinkpad-t14-gen-1-efi",
+      "title_en": "ThinkPad T14 Gen 1",
+      "folder": "ThinkPad-T14-Gen-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T14s Gen 1",
+      "slug": "thinkpad-t14s-gen-1-efi",
+      "title_en": "ThinkPad T14s Gen 1",
+      "folder": "ThinkPad-T14s-Gen-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T15 Gen 1",
+      "slug": "thinkpad-t15-gen-1-efi",
+      "title_en": "ThinkPad T15 Gen 1",
+      "folder": "ThinkPad-T15-Gen-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T440",
+      "slug": "thinkpad-t440-efi",
+      "title_en": "ThinkPad T440",
+      "folder": "ThinkPad-T440",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T450s",
+      "slug": "thinkpad-t450s-efi",
+      "title_en": "ThinkPad T450s",
+      "folder": "ThinkPad-T450s",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T460 T460p",
+      "slug": "thinkpad-t460-t460p-efi",
+      "title_en": "ThinkPad T460 T460p",
+      "folder": "ThinkPad-T460-T460p",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T470 T470s T470p",
+      "slug": "thinkpad-t470-t470s-t470p-efi",
+      "title_en": "ThinkPad T470 T470s T470p",
+      "folder": "ThinkPad-T470-T470s-T470p",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/T/T480s",
+      "slug": "thinkpad-t480s-efi",
+      "title_en": "ThinkPad T480s",
+      "folder": "ThinkPad-T480s",
+      "version": "1.0.8"
+    }
+  ]
+}
